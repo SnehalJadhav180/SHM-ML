@@ -1,8 +1,9 @@
-# Python Environment Files
+ECHO is on.
+# Python virtual environment
 venv/
-__pycache__/
-*.pyc
+.venv/
 
-# Machine Learning Model Files
-*.joblib
-*.h5
+# Other common ignore files (optional but recommended)
+*.pyc
+__pycache__/
+.DS_Storevenv/ 
