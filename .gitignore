@@ -1,0 +1,8 @@
+# Python Environment Files
+venv/
+__pycache__/
+*.pyc
+
+# Machine Learning Model Files
+*.joblib
+*.h5
